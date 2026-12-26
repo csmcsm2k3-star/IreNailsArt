@@ -66,9 +66,8 @@ Fotos que aparecen en la galería filtrable de la página.
 
 ## ℹ️ Notas generales
 
-- **Fallback automático**: mientras no existan las fotos locales, el sitio carga
-  imágenes de Unsplash automáticamente. En cuanto coloques tus propias fotos con
-  los nombres correctos, reemplazarán a las de Unsplash.
+- **Solo fotos reales** de trabajos de Irene: nunca de bancos de imágenes.
+  Después de copiarlas, hay que añadirlas en `index.html`.
 - **Optimización**: comprime las imágenes antes de subirlas (puedes usar
   [Squoosh](https://squoosh.app/) o [TinyPNG](https://tinypng.com/)).
 - **Formato WebP**: si puedes, usa `.webp` en lugar de `.jpg` para mejor

@@ -29,7 +29,7 @@
   <!-- <link rel="icon" type="image/x-icon" href="images/logo/favicon.ico"> -->
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
   <style>
     .nav-links a { color: #8b4a42 !important; }
   </style>
@@ -52,7 +52,6 @@
     <ul class="nav-links">
       <li><a href="#gallery">Diseños</a></li>
       <li><a href="#services">Servicios</a></li>
-      <li><a href="#reviews">Reseñas</a></li>
       <li><a href="#location">Ubicación</a></li>
       <li><a href="#booking">Cita</a></li>
     </ul>
@@ -67,7 +66,6 @@
     <button class="mobile-close" onclick="toggleMenu()" aria-label="Cerrar menú">✕</button>
     <a href="#gallery" onclick="toggleMenu()">Diseños</a>
     <a href="#services" onclick="toggleMenu()">Servicios</a>
-    <a href="#reviews" onclick="toggleMenu()">Reseñas</a>
     <a href="#location" onclick="toggleMenu()">Ubicación</a>
     <a href="#booking" onclick="toggleMenu()">Reservar Cita</a>
   </div>
@@ -100,49 +98,14 @@
         <a href="#gallery" class="btn-outline" id="heroGalleryBtn">Ver diseños</a>
       </div>
 
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-num">500+</span>
-          <span class="stat-label">Clientas felices</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-num">8</span>
-          <span class="stat-label">Años de experiencia</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-num">4.9★</span>
-          <span class="stat-label">Valoración media</span>
-        </div>
-      </div>
     </div><!-- /hero-left -->
 
     <div class="hero-right">
-      <div class="hero-image-grid">
-        <!--
-        HERO IMAGES: coloca tus fotos en images/hero/
-        Nombres sugeridos: hero-1.jpg, hero-2.jpg, hero-3.jpg, hero-4.jpg
-        Reemplaza los src de Unsplash con tus propias imágenes cuando estén listas.
-      -->
-        <div class="hero-img">
-          <img src="images/hero/hero-1.jpg"
-            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80'"
-            alt="Diseño de uñas" loading="lazy">
-        </div>
-        <div class="hero-img">
-          <img src="images/hero/hero-2.jpg"
-            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f592d8db?w=400&q=80'"
-            alt="Uñas elegantes" loading="lazy">
-        </div>
-        <div class="hero-img">
-          <img src="images/hero/hero-3.jpg"
-            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80'" alt="Nail art"
-            loading="lazy">
-        </div>
-        <div class="hero-img">
-          <img src="images/hero/hero-4.jpg"
-            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=400&q=80'" alt="Manicura"
-            loading="lazy">
-        </div>
+      <div class="hero-brand">
+        <p class="hero-brand-name">Ire <em>Nails</em> Art</p>
+        <div class="section-line"></div>
+        <p class="hero-brand-text">Uñas esculpidas<br>y nail art a mano alzada</p>
+        <a href="https://www.instagram.com/irenailsart/" target="_blank" rel="noopener noreferrer">@irenailsart</a>
       </div>
     </div><!-- /hero-right -->
   </section>
@@ -158,110 +121,39 @@
       <div class="section-line"></div>
     </div>
 
-    <div class="gallery-filter">
-      <button class="filter-btn active" data-filter="all" id="filterAll">Todos</button>
-      <button class="filter-btn" data-filter="french" id="filterFrench">French</button>
-      <button class="filter-btn" data-filter="gel" id="filterGel">Gel</button>
-      <button class="filter-btn" data-filter="arte" id="filterArte">Nail Art</button>
-      <button class="filter-btn" data-filter="acrílico" id="filterAcrilico">Acrílico</button>
+    <!-- Enlaces a trabajos reales de Irene hasta tener sus fotos originales -->
+    <div class="works-grid">
+      <a class="work-card" href="https://www.instagram.com/p/Dfj28unCpaR/" target="_blank" rel="noopener noreferrer">
+        <span class="work-style">Mano alzada</span>
+        <span class="work-name">Hojas granate sobre base natural</span>
+        <span class="work-link">Ver en Instagram →</span>
+      </a>
+      <a class="work-card" href="https://www.instagram.com/reel/DePit2mCLB6/" target="_blank" rel="noopener noreferrer">
+        <span class="work-style">Francesa</span>
+        <span class="work-name">Francesa dorada con hojas de otoño</span>
+        <span class="work-link">Ver en Instagram →</span>
+      </a>
+      <a class="work-card" href="https://www.instagram.com/reel/Dd_XVaEi2Dg/" target="_blank" rel="noopener noreferrer">
+        <span class="work-style">Animal print</span>
+        <span class="work-name">Leopardo y nude</span>
+        <span class="work-link">Ver en Instagram →</span>
+      </a>
+      <a class="work-card" href="https://www.instagram.com/p/Dg-0PIlCvcT/" target="_blank" rel="noopener noreferrer">
+        <span class="work-style">Efectos</span>
+        <span class="work-name">Plateado metalizado con puntos</span>
+        <span class="work-link">Ver en Instagram →</span>
+      </a>
+      <a class="work-card" href="https://www.instagram.com/p/DfkisI2K3ND/" target="_blank" rel="noopener noreferrer">
+        <span class="work-style">Decoración 3D</span>
+        <span class="work-name">Perforados y anillos</span>
+        <span class="work-link">Ver en Instagram →</span>
+      </a>
+      <a class="work-card" href="https://www.instagram.com/p/DhGRo4qymxH/" target="_blank" rel="noopener noreferrer">
+        <span class="work-style">Navidad</span>
+        <span class="work-name">Árbol dorado en relieve</span>
+        <span class="work-link">Ver en Instagram →</span>
+      </a>
     </div>
-
-    <div class="gallery-grid">
-      <!--
-      GALLERY IMAGES: coloca tus fotos en images/gallery/
-      Nombres sugeridos: french-1.jpg, french-2.jpg, gel-1.jpg, gel-2.jpg,
-      arte-1.jpg, arte-2.jpg, acrilico-1.jpg, acrilico-2.jpg
-      El atributo onerror carga una imagen de Unsplash como respaldo temporal.
-    -->
-
-      <!-- French -->
-      <div class="gallery-item" data-category="french" onclick="openLightbox(this)" id="galleryFrench1">
-        <img src="images/gallery/french-1.jpg"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&q=85'"
-          alt="French manicure clásica">
-        <div class="gallery-overlay">
-          <span class="tag-pill">French</span>
-          <span>French Clásico</span>
-        </div>
-      </div>
-
-      <!-- Gel -->
-      <div class="gallery-item" data-category="gel" onclick="openLightbox(this)" id="galleryGel1">
-        <img src="images/gallery/gel-1.jpg"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f592d8db?w=500&q=85'"
-          alt="Uñas de gel semipermanente">
-        <div class="gallery-overlay">
-          <span class="tag-pill">Gel</span>
-          <span>Semipermanente Rosa</span>
-        </div>
-      </div>
-
-      <!-- Nail Art -->
-      <div class="gallery-item" data-category="arte" onclick="openLightbox(this)" id="galleryArte1">
-        <img src="images/gallery/arte-1.jpg"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=500&q=85'"
-          alt="Nail art floral">
-        <div class="gallery-overlay">
-          <span class="tag-pill">Nail Art</span>
-          <span>Arte Floral</span>
-        </div>
-      </div>
-
-      <!-- Acrílico -->
-      <div class="gallery-item" data-category="acrílico" onclick="openLightbox(this)" id="galleryAcrilico1">
-        <img src="images/gallery/acrilico-1.jpg"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&q=85'"
-          alt="Uñas acrílicas nude">
-        <div class="gallery-overlay">
-          <span class="tag-pill">Acrílico</span>
-          <span>Acrílico Nude</span>
-        </div>
-      </div>
-
-      <!-- French 2 -->
-      <div class="gallery-item" data-category="french" onclick="openLightbox(this)" id="galleryFrench2">
-        <img src="images/gallery/french-2.jpg"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f592d8db?w=500&q=85'"
-          alt="French manicure moderno">
-        <div class="gallery-overlay">
-          <span class="tag-pill">French</span>
-          <span>French Moderno</span>
-        </div>
-      </div>
-
-      <!-- Gel 2 -->
-      <div class="gallery-item" data-category="gel" onclick="openLightbox(this)" id="galleryGel2">
-        <img src="images/gallery/gel-2.jpg"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=500&q=85'"
-          alt="Gel rojo pasión">
-        <div class="gallery-overlay">
-          <span class="tag-pill">Gel</span>
-          <span>Gel Rojo Pasión</span>
-        </div>
-      </div>
-
-      <!-- Nail Art 2 -->
-      <div class="gallery-item" data-category="arte" onclick="openLightbox(this)" id="galleryArte2">
-        <img src="images/gallery/arte-2.jpg"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&q=85'"
-          alt="Arte geométrico en uñas">
-        <div class="gallery-overlay">
-          <span class="tag-pill">Nail Art</span>
-          <span>Arte Geométrico</span>
-        </div>
-      </div>
-
-      <!-- Acrílico 2 -->
-      <div class="gallery-item" data-category="acrílico" onclick="openLightbox(this)" id="galleryAcrilico2">
-        <img src="images/gallery/acrilico-2.jpg"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f592d8db?w=500&q=85'"
-          alt="Acrílico efecto mármol">
-        <div class="gallery-overlay">
-          <span class="tag-pill">Acrílico</span>
-          <span>Efecto Mármol</span>
-        </div>
-      </div>
-    </div><!-- /gallery-grid -->
   </section>
 
 
@@ -318,129 +210,6 @@
         </p>
         <span class="service-price">desde 90€</span>
       </div>
-    </div>
-  </section>
-
-
-  <!-- ═══════════════════════════
-     REVIEWS
-     ═══════════════════════════ -->
-  <section id="reviews">
-    <div class="section-header">
-      <span class="section-tag">Lo que dicen de nosotras</span>
-      <h2 class="section-title">Reseñas de <em>clientes</em></h2>
-      <div class="section-line"></div>
-    </div>
-
-    <!-- Botón para abrir formulario -->
-    <div class="reviews-toggle-wrap" id="reviewsToggleWrap">
-      <button class="btn-review-toggle" onclick="openReviewForm()" id="openReviewBtn">
-        ✦ Dejar una reseña
-      </button>
-    </div>
-
-    <div class="reviews-carousel" id="reviewsCarousel" role="region" aria-label="Carrusel de reseñas">
-      <div class="reviews-track" id="reviewsTrack">
-
-        <div class="review-slide">
-          <div class="review-stars" aria-label="5 estrellas">★★★★★</div>
-          <p class="review-text">"Llevo más de dos años viniendo y nunca me han decepcionado. El resultado siempre
-            supera mis expectativas y el trato es inmejorable."</p>
-          <span class="review-author">— María G., clienta habitual</span>
-        </div>
-
-        <div class="review-slide">
-          <div class="review-stars" aria-label="5 estrellas">★★★★★</div>
-          <p class="review-text">"Me hicieron las uñas para mi boda y quedaron absolutamente perfectas. Todas mis
-            invitadas me preguntaron dónde me las había hecho."</p>
-          <span class="review-author">— Laura M., novia feliz</span>
-        </div>
-
-        <div class="review-slide">
-          <div class="review-stars" aria-label="5 estrellas">★★★★★</div>
-          <p class="review-text">"El ambiente es precioso, muy relajante. Los diseños son únicos y los productos de muy
-            buena calidad. ¡Totalmente recomendable!"</p>
-          <span class="review-author">— Sofía R., nueva clienta</span>
-        </div>
-
-        <div class="review-slide">
-          <div class="review-stars" aria-label="5 estrellas">★★★★★</div>
-          <p class="review-text">"Reservé por WhatsApp y en minutos me confirmaron la cita. Súper fácil y cómodo. El
-            resultado de mis acrílicas fue espectacular."</p>
-          <span class="review-author">— Elena P., clienta frecuente</span>
-        </div>
-
-        <div class="review-slide">
-          <div class="review-stars" aria-label="4 estrellas">★★★★☆</div>
-          <p class="review-text">"Muy profesionales y atentas. Me asesoraron sobre qué diseño quedaba mejor con mi tono
-            de piel. ¡Salí encantada!"</p>
-          <span class="review-author">— Carmen V., primera visita</span>
-        </div>
-
-      </div><!-- /reviews-track -->
-
-      <div class="carousel-arrows">
-        <button class="carr-btn" onclick="prevSlide()" aria-label="Reseña anterior">&#8592;</button>
-        <button class="carr-btn" onclick="nextSlide()" aria-label="Siguiente reseña">&#8594;</button>
-      </div>
-      <div class="carousel-nav" id="carouselDots" role="tablist" aria-label="Navegación del carrusel"></div>
-    </div>
-
-    <!-- ── REVIEW SUBMISSION FORM ── -->
-    <div class="review-form-section" id="reviewFormSection" hidden>
-      <h3 class="review-form-title">Deja tu <em>reseña</em></h3>
-      <form class="review-form" id="reviewForm" onsubmit="submitReview(event)" novalidate>
-
-        <div class="rform-row">
-          <div class="rform-field">
-            <label for="rName">Nombre *</label>
-            <input type="text" id="rName" placeholder="Tu nombre" autocomplete="given-name">
-          </div>
-          <div class="rform-field">
-            <label>Tipo de visita *</label>
-            <div class="rform-radios">
-              <label class="radio-label">
-                <input type="radio" name="visitType" value="Primera visita">
-                Primera visita
-              </label>
-              <label class="radio-label">
-                <input type="radio" name="visitType" value="Clienta habitual">
-                Clienta habitual
-              </label>
-            </div>
-          </div>
-        </div>
-
-        <div class="rform-field">
-          <label>Puntuación *</label>
-          <div class="star-picker" id="starPicker" role="group" aria-label="Selecciona puntuación">
-            <span class="star-pick" data-val="1" role="button" tabindex="0" aria-label="1 estrella">★</span>
-            <span class="star-pick" data-val="2" role="button" tabindex="0" aria-label="2 estrellas">★</span>
-            <span class="star-pick" data-val="3" role="button" tabindex="0" aria-label="3 estrellas">★</span>
-            <span class="star-pick" data-val="4" role="button" tabindex="0" aria-label="4 estrellas">★</span>
-            <span class="star-pick" data-val="5" role="button" tabindex="0" aria-label="5 estrellas">★</span>
-          </div>
-          <input type="hidden" id="rStars">
-        </div>
-
-        <div class="rform-field">
-          <label for="rComment">Comentario <span class="optional">(opcional)</span></label>
-          <textarea id="rComment" rows="4" placeholder="Cuéntanos tu experiencia..."></textarea>
-        </div>
-
-        <div id="rFormError" class="rform-error" role="alert" aria-live="polite"></div>
-
-        <div class="rform-actions">
-          <button type="submit" class="btn-primary">
-            Enviar reseña por WhatsApp
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M5 12h14M12 5l7 7-7 7"/>
-            </svg>
-          </button>
-          <button type="button" class="btn-cancel-review" onclick="closeReviewForm()">Cancelar</button>
-        </div>
-        <p class="rform-note">Tu reseña nos llegará por WhatsApp y la publicaremos encantadas 💅</p>
-      </form>
     </div>
   </section>
 
@@ -543,7 +312,6 @@
       <a href="#hero">Inicio</a>
       <a href="#gallery">Diseños</a>
       <a href="#services">Servicios</a>
-      <a href="#reviews">Reseñas</a>
       <a href="#location">Ubicación</a>
       <a href="#booking">Cita</a>
     </nav>
@@ -563,18 +331,8 @@
   </a>
 
 
-  <!-- ═══════════════════════════
-     LIGHTBOX
-     ═══════════════════════════ -->
-  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)" role="dialog" aria-modal="true"
-    aria-label="Imagen ampliada">
-    <button class="lb-close" onclick="closeLightbox()" aria-label="Cerrar imagen">✕</button>
-    <img id="lightboxImg" src="" alt="Diseño ampliado">
-  </div>
-
-
   <!-- Scripts -->
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 
 </html>
