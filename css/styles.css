@@ -450,8 +450,21 @@ section {
   margin: 0 auto;
 }
 
-.works-grid[hidden] {
-  display: none;
+.works-note {
+  max-width: 62ch;
+  margin: 0 auto 2.4rem;
+  text-align: center;
+  text-wrap: pretty;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.works-note a {
+  display: block;
+  width: fit-content;
+  margin: .4rem auto 0;
+  padding: .6rem 0;
+  color: var(--deep);
 }
 
 .work-card {
@@ -824,6 +837,12 @@ footer {
     grid-template-columns: 1fr 1fr;
     gap: .2rem 1rem;
     margin-bottom: 2rem;
+  }
+
+  /* Con un evento activo hay pestañas impares: la primera ocupa su propia fila */
+  .works-tab:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
   }
 
   .works-grid {
