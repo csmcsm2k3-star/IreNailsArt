@@ -18,7 +18,6 @@ function toggleMenu() {
   const test = /^\d{4}-\d\d-\d\d$/.exec(new URLSearchParams(location.search).get('fecha') || '');
   const today = test ? new Date(test[0] + 'T12:00') : new Date();
   const tabs = document.querySelector('.works-tabs');
-  const wa = document.getElementById('bookingWaBtn').href.split('?')[0];
 
   const el = (tag, props, ...children) => {
     const node = Object.assign(document.createElement(tag), props);
@@ -26,16 +25,21 @@ function toggleMenu() {
     return node;
   };
 
-  eventosActivos(today).reverse().forEach(ev => {
+  const activos = eventosActivos(today);
+
+  if (activos.length) {
+    const fondo = el('div', { className: 'adornos' });
+    fondo.setAttribute('aria-hidden', 'true');
+    fondo.innerHTML = activos[0].adornos
+      .map((dibujo, i) => `<span class="adorno adorno-${i + 1} adorno-${dibujo}">${ADORNOS[dibujo]}</span>`).join('');
+    document.getElementById('gallery').prepend(fondo);
+  }
+
+  activos.filter(ev => ev.fotos.length === 6).reverse().forEach(ev => {
     const tab = el('button', { className: 'works-tab', type: 'button', id: 'tab-' + ev.id }, ev.nombre);
     tab.setAttribute('role', 'tab');
     tab.setAttribute('aria-controls', 'panel-' + ev.id);
     tabs.prepend(tab);
-
-    const link = el('a', {
-      href: wa + '?text=' + encodeURIComponent(`¡Hola! Quiero pedir cita para un diseño de ${ev.nombre}.`),
-      target: '_blank', rel: 'noopener noreferrer'
-    }, 'Pedir cita para un diseño así');
 
     const cards = ev.fotos.map(([slug, titulo, post]) => {
       const img = el('img', { width: 800, height: 1000, alt: `${ev.nombre}: ${titulo}`, loading: 'lazy' });
@@ -47,7 +51,7 @@ function toggleMenu() {
     });
 
     const panel = el('div', { className: 'works-panel', id: 'panel-' + ev.id },
-      el('p', { className: 'works-note' }, ev.nota, link),
+      el('p', { className: 'works-note' }, ev.nota),
       el('div', { className: 'works-grid' }, ...cards));
     panel.setAttribute('role', 'tabpanel');
     panel.setAttribute('aria-labelledby', tab.id);

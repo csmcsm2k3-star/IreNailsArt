@@ -405,6 +405,64 @@ section {
   margin-bottom: 2.2rem;
 }
 
+/* Adornos de temporada: detrás del contenido (dibujos en js/eventos.js) */
+#gallery {
+  position: relative;
+  isolation: isolate;
+}
+
+.adornos {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.adorno {
+  position: absolute;
+  opacity: .5;
+}
+
+.adorno svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.a-linea { fill: none; stroke: var(--gold); stroke-width: 2.5; }
+.a-linea.a-rosada { stroke: var(--rose); stroke-width: 1.5; }
+.a-linea.a-gruesa { stroke-width: 4; }
+.a-linea.a-verde { stroke: #a3ab86; }
+.a-hoja { fill: #a3ab86; }
+.a-claro { fill: var(--cream); }
+.a-pliegue { fill: none; stroke: var(--cream); stroke-width: 2; }
+.a-rosa { fill: var(--rose); }
+.a-oro { fill: var(--gold); }
+.a-granate { fill: var(--deep); }
+.a-calabaza { fill: #d99a6c; stroke: var(--cream); stroke-width: 1.5; }
+.a-blanco { fill: #fff; stroke: var(--rose); stroke-width: 1.5; }
+
+.adorno-1 { width: 124px; top: 84px; left: calc(50% - 500px); transform: rotate(-12deg); }
+.adorno-2 { width: 88px; top: 70px; right: calc(50% - 470px); transform: rotate(10deg); }
+.adorno-3 { width: 54px; top: 250px; left: 4%; transform: rotate(14deg); }
+.adorno-4 { width: 58px; top: 220px; right: 5%; transform: rotate(12deg); }
+.adorno-5 { width: 100px; top: 44%; left: -28px; transform: rotate(16deg); }
+.adorno-6 { width: 92px; top: 58%; right: -14px; transform: rotate(14deg); }
+.adorno-7 { width: 50px; top: 80%; left: 14px; transform: rotate(-10deg); }
+.adorno-8 { width: 64px; bottom: 22px; right: 7%; transform: rotate(-8deg); }
+
+/* Los dibujos altos, más estrechos para no pisar el título */
+.adorno-1.adorno-tulipan { width: 84px; }
+.adorno-2.adorno-serpentina { width: 58px; }
+.adorno-4.adorno-serpentina { width: 38px; }
+
+/* La telaraña siempre va en la esquina */
+.adorno-telarana { width: 170px; top: 0; left: 0; transform: none; }
+.adorno-telarana .a-linea { stroke-width: .8; }
+
 .works-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -457,14 +515,6 @@ section {
   text-wrap: pretty;
   line-height: 1.7;
   color: var(--text);
-}
-
-.works-note a {
-  display: block;
-  width: fit-content;
-  margin: .4rem auto 0;
-  padding: .6rem 0;
-  color: var(--deep);
 }
 
 .work-card {
@@ -866,4 +916,19 @@ footer {
   .hero-left {
     padding: 4.5rem 1.5rem 2.5rem;
   }
+}
+
+@media (max-width: 1100px) {
+  .adorno-1 { width: 66px; top: 18px; left: 18px; }
+  .adorno-2 { width: 46px; top: 26px; right: 22px; }
+  .adorno-3 { width: 26px; top: 150px; left: 8px; }
+  .adorno-4 { width: 28px; top: 146px; right: 10px; }
+  .adorno-5, .adorno-6 { display: none; }
+  .adorno-7 { width: 32px; top: auto; bottom: 12px; left: 18%; }
+  .adorno-8 { width: 38px; bottom: 12px; right: 18%; }
+  .adorno-telarana { width: 104px; top: 0; left: 0; }
+  .adorno-1.adorno-tulipan { width: 38px; }
+  .adorno-1.adorno-conejo { width: 50px; }
+  .adorno-2.adorno-tulipan, .adorno-2.adorno-serpentina, .adorno-2.adorno-helado { width: 34px; top: 16px; }
+  .adorno-4.adorno-serpentina, .adorno-7.adorno-tulipan, .adorno-7.adorno-serpentina { width: 20px; }
 }
